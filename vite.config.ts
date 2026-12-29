@@ -25,7 +25,7 @@ export default defineConfig({
           { src: '/icons/maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
         ],
         shortcuts: [{ name: 'Add a tile', url: '/new', icons: [{ src: '/icons/icon-192.png', sizes: '192x192' }] }],
-        share_target: { action: '/new', method: 'GET', params: { title: 'title', text: 'text', url: 'url' } },
+        share_target: { action: '/new', method: 'GET', enctype: 'application/x-www-form-urlencoded', params: { title: 'title', text: 'text', url: 'url' } },
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
